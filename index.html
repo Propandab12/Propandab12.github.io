@@ -43,14 +43,12 @@
             </ul>
 
             <h3>📝 Example Bug Report Format</h3>
-            <div class="code-box">
-                <strong>Title:</strong> UI Shop buttons overlap on mobile screens<br>
-                <strong>Severity:</strong> Medium (Affects purchases)<br>
-                <strong>Platform:</strong> Mobile (Android)<br>
-                <strong>Steps to Reproduce:</strong> 1. Open the game on mobile. 2. Click the 'Shop' icon. 3. Observe the overlap.<br>
-                <strong>Expected Result:</strong> Shop buttons align perfectly.<br>
-                <strong>Actual Result:</strong> The 'Buy' button blocks the close menu icon.
-            </div>
+<div class="code-box">
+  <strong>Title:</strong> Mobile Shop UI overlap blocks close button and throws nil error<br>
+  <strong>Steps:</strong> 1. Launch on Android. 2. Open Shop menu. 3. Tap overlapping Buy/Close area.<br>
+  <span style="color: #ff6b6b;">F9 Log: PlayerGui.StoreMenu.ClientScript:64: attempt to index nil with 'Visible'</span>
+</div>
+
         </section>
 
         <section>
