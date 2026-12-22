@@ -12,7 +12,7 @@ I help gaming teams ship stable updates, keep Discord communities safe, and grow
 ## 🕹 1. Roblox QA Testing
 I combine normal playthroughs with targeted stress testing to catch game-breaking bugs, UI scaling issues, and exploits before release.
 
-- **Devices:** Windows PC *(Insert CPU/GPU/RAM)* & Android *(Insert Phone/OS)*
+- **Devices:** Windows PC  & Android 
 - **Proof & Logs:** Roblox `F9` Developer Console logs, 15–30s trimmed clips, and UI screenshots
 - **Testing Focus:** Rapid input stress tests, mobile touch/thumbstick overlap, datastore saving, and map collision gaps
 
