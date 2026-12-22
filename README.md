@@ -1,72 +1,70 @@
 # Propandab12's Portfolio
 **Roblox QA Tester • Discord Moderator • Content Creator**
 
-👋 **About Me**
-I am a multi-talented professional who has a years worth of experience in helping gaming communities grow and succeed. I thoroughly test Roblox games to find game-breaking bugs, keep Discord servers safe and active, and create engaging content to bring in new players. 
-
-📌 **Contact Me:** 
-- 💬 **Discord:** supercoolninja.
-- 📧 **Email:** Lamaj0765@gmail.com
-- 🎬 **Content Channel:** www.youtube.com/@Propandab12
+## 👋 About Me
+I help gaming teams ship stable updates, keep Discord communities safe, and grow player bases with engaging videos.
+- **Discord:** supercoolninja.
+- **Email:** Lamaj0765@gmail.com
+- **YouTube:** https://youtube.com
 
 ---
 
-### 🕹️ 1. Roblox QA Testing
-I test games like a real player while hunting down glitches, map exploits, and UI issues to save developers time.
+## 🕹 1. Roblox QA Testing
+I combine normal playthroughs with targeted stress testing to catch game-breaking bugs, UI scaling issues, and exploits before release.
 
-- **Devices I Test On:** Windows P.C, Android phone
-- **My Testing Style:** I record my full gameplay, test features multiple times, and look for sneaky bugs that are hard to spot.
+- **Devices:** Windows PC *(Insert CPU/GPU/RAM)* & Android *(Insert Phone/OS)*
+- **Proof & Logs:** Roblox `F9` Developer Console logs, 15–30s trimmed clips, and UI screenshots
+- **Testing Focus:** Rapid input stress tests, mobile touch/thumbstick overlap, datastore saving, and map collision gaps
 
-#### 📂 Testing companies I have worked with
-- Zombie Obby Games
-- Guildcat Games
-- Head Tap
-- Mappy Tappy
-- And more...
-#### 📝 Example Bug Report Format
-> **Title:** UI Shop buttons overlap on mobile screens
-> **Severity:** Medium (Affects purchases)
-> **Platform:** Mobile (Android)
-> **Steps to Reproduce:** 1. Open the game on mobile. 2. Click the 'Shop' icon. 3. Observe the overlap.
-> **Expected Result:** Shop buttons align perfectly.
-> **Actual Result:** The 'Buy' button blocks the close menu icon.
+### 📂 QA Testing Experience
+- **Mappy Tappy (3k+ Members):** Tested cross-platform PC and mobile builds to catch UI overlap and progression blockers.
+- **Zombie Obby Games (1k+ Members):** Checked map collision, checkpoints, and movement loops across full runs.
+- **Guildcat Games & Head Tap (300–500+ Members):** Tested shop prompts, server stability, and onboarding flows prior to updates.
 
----
+### 📝 Sample Bug Report
+```text
+Title: [Blocker] Rapidly closing Shop UI on mobile freezes movement
+Severity: High (Progression Blocker)
+Platform: Android Mobile & Windows PC
 
-### 💬 2. Discord Server Moderation
-I manage online communities to protect members from raids, stop scam links, and keep the environment friendly.
+Steps to Reproduce:
+1. Open the main lobby Shop NPC menu.
+2. Tap 'X' twice rapidly before the closing animation ends.
+3. Try moving with the thumbstick or WASD keys.
 
-- **Moderation Tools I Know:**  Discord AutoMod, Dyno, MEE6, Carl-bot, Arcane...
-- **Core Skills:** Active chat engagement, ticket handling, raid prevention, and conflict resolution.
-
-#### 📂 Moderation Experience
-- **Crush Depth** — **1,600+ Members**
-  - *Role:* Moderator
-  - *Impact:* Kept chats clean, Handled tickets, and helped new members.
-- **Mauv studio** — **3,500+ Members**
-  - *Role:* Moderator
-  - *Impact:* Helped users and handled player support tickets.
+Expected: Shop closes cleanly and normal movement resumes.
+Actual: Menu closes, but camera stays locked and movement freezes.
+F9 Log: Players.Propandab12.PlayerGui.ShopUI.ClientHandler:48: attempt to index nil with 'WalkSpeed'
+```
 
 ---
 
-### 🎬 3. Content Creation
-I create gaming content that builds hype and drives player engagement. I can use these skills to help showcase upcoming updates or create tutorials for your community.
+## 💬 2. Discord Server Moderation
+I protect online communities from raids and scam links while keeping chats welcoming and active.
+- **Bots & Tools:** AutoMod, Dyno, MEE6, Carl-bot, Arcane
+- **Core Duties:** Ticket support, raid defense, conflict resolution, and chat engagement
 
-- **Platforms:** YouTube(Main),Tiktok
-- **Niche/Focus:** Roblox gameplay, updates, tutorials'
-- **Stats:** 300+ Total Subscribers / 100k+ Total Views
-#### 📈 Best Performing Content
-- **Unlocking the gorgon in necromerger** — `18,000+ views` on YouTube
-  - *Description:* My current best performing short showing me unlock a Legendary creature in Necromerger.
-- **+1 Speed Evolve World 3 Walkthrough No Deaths In Roblox!** — 1500+ views` on YouTube
-  - *Description:* My current best performing video showing me doing a walkthrough in world 3 of the game.
-#### 📂 Companies I have worked for
-- **Mauv studio** - **3,500+ Members**
-  - *Role:* Content Creator
-  - *Impact:* Produced content about their game and promoted it.
-- **DualMod Core** - **2,000+ Members**
-  - *Role:* Content Creator
-  - *Impact:* Produced content about their game and promoted it.
+### 📂 Moderation Experience
+- **Mauv studio (3,500+ Members):** Moderated active channels and resolved player support tickets.
+- **Mappy Tappy (3,000+ Members):** Enforced server rules and handled member assistance tickets.
+- **Crush Depth & Modhelm (1,600–2,000+ Members):** Managed player reports, kept chats clean, and onboarded newcomers.
 
 ---
-Thank you for your time! Let's work together to make your community and game successful.
+
+## 🎬 3. Content Creation
+I produce gameplay showcases, update previews, and tutorials that attract new players.
+- **Platforms:** YouTube (Main) & TikTok
+- **Channel Stats:** 300+ Subscribers | 100k+ Total Views
+
+### 📈 Top Performing Videos
+- **Necromerger Showcase (18k+ Views):** Short highlighting a rare creature unlock.
+- **Roblox Obby Walkthrough (1.5k+ Views):** Full World 3 no-death guide.
+
+### 📂 Brand & Studio Collaborations
+- **Mauv studio (3,500+ Members):** Created promotional game videos to drive player traffic.
+- **DualMod Core (2,000+ Members):** Produced showcase videos highlighting server bot features.
+- **Be Diao Nexus (1,000+ Members):** Filmed gameplay content to promote community growth.
+
+---
+
+Thank you for checking out my portfolio! Reach out on Discord or email to work together.
